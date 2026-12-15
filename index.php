@@ -16,7 +16,7 @@
 body {
     font-family: Arial, sans-serif;
     min-height: 100vh;
-    background: linear-gradient(135deg, #10172a, #263b65);
+    background: linear-gradient(135deg, #101a2a, #263b65);
     color: white;
     display: flex;
     flex-direction: column;
@@ -33,7 +33,7 @@ header {
 .logo {
     font-size: 25px;
     font-weight: bold;
-    color: #55d6ff;
+    color: #8555ff;
 }
 
 header nav a {
@@ -44,7 +44,7 @@ header nav a {
 }
 
 header nav a:hover {
-    color: #55d6ff;
+    color: #55ff66;
 }
 
 /* CONTENIDO PRINCIPAL */
@@ -67,11 +67,11 @@ main {
 }
 
 .contenido h1 span {
-    color: #d41515;
+    color: #d45e15;
 }
 
 .contenido p {
-    color: #cbd5e1;
+    color: #e1cbd1;
     font-size: 18px;
     line-height: 1.6;
     margin-bottom: 40px;
@@ -88,18 +88,34 @@ main {
 .boton {
     text-decoration: none;
     color: white;
-    background: #2679d9;
+    background: #d626d9;
     padding: 18px 35px;
     border-radius: 12px;
     font-size: 17px;
     font-weight: bold;
     transition: all 0.3s ease;
     box-shadow: 0 5px 20px #00000030;
+
+   font-weight: bold; 
+}
+
+.boton4 {
+    text-decoration: none;
+    color: white;
+    background: #fb660a;
+    padding: 18px 35px;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px #00000030;
+
+   font-weight: bold; 
 }
 
 .boton:hover {
-    background: #55d6ff;
-    color: #10172a;
+    background: #ff5555;
+    color: #1e102a;
     transform: translateY(-5px);
 }
 
@@ -107,7 +123,7 @@ main {
 footer {
     text-align: center;
     padding: 20px;
-    color: #94a3b8;
+    color: #b894af;
     font-size: 14px;
 }
 
@@ -141,7 +157,7 @@ footer {
 <body>
 
 <header>
-    <div class="logo">MI EMPRESA</div>
+    <div class="logo">saturno</div>
 
     <nav>
         <a href="#inicio">Inicio</a>
@@ -152,19 +168,21 @@ footer {
 <main id="inicio">
     <div class="contenido">
 
-        <h1>Bienvenido a <span>Mi Página</span></h1>
+        <h1>yurica <span>katy bautista</span></h1>
 
         <p>
             Descubre nuestros servicios y encuentra
             todo lo que necesitas en un solo lugar.
         </p>
 
+
         <div class="menu" id="menu">
-            <a href="pagina1.html" class="boton">Botón 1</a>
+            <a href="pagina1.html" class="boton">noso 1</a>
 
-            <a href="pagina2.html" class="boton">Botón 2</a>
+            <a href="pagina2.html" class="boton">entrada 2</a>
 
-            <a href="pagina3.html" class="boton">Botón 3</a>
+            <a href="pagina3.html" class="boton">salir 3</a>
+             <a href="pagina3.html" class="boton4">perfil 4</a>
         </div>
 
     </div>
